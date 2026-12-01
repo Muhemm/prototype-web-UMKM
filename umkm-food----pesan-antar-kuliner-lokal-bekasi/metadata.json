@@ -1,0 +1,8 @@
+{
+  "name": "UMKM FOOD    Pesan Antar Kuliner Lokal Bekasi",
+  "description": "Platform pesan-antar makanan dan minuman UMKM lokal Bekasi yang interaktif dengan penyimpanan cloud database, pelacakan pesanan, pembayaran QRIS \u0026 Virtual Account, ulasan, dan pusat bantuan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

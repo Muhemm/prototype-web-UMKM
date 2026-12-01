@@ -1,0 +1,623 @@
+<div style="width: 463px; height: 350px; position: relative; overflow: hidden; border-radius: 5px; border: 1px #8A38F5 solid">
+  <div style="width: 196px; padding-left: 50px; padding-right: 50px; padding-top: 14px; padding-bottom: 14px; left: 133px; top: 20px; position: absolute; background: #2E5A44; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 10px; display: inline-flex">
+    <div style="align-self: stretch; color: white; font-size: 24px; font-family: Inter; font-weight: 400; word-wrap: break-word">Kategori</div>
+  </div>
+  <div style="width: 392px; height: 146px; left: 20px; top: 183px; position: absolute; border-radius: 12px; flex-direction: column; justify-content: space-between; align-items: flex-start; display: inline-flex">
+    <div data-property-1="kategori - closed" style="width: 196px; padding-left: 50px; padding-right: 50px; padding-top: 14px; padding-bottom: 14px; background: #2E5A44; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 10px; display: flex">
+      <div style="align-self: stretch; color: white; font-size: 24px; font-family: Inter; font-weight: 400; word-wrap: break-word">Kategori</div>
+    </div>
+    <div style="width: 392px; height: 58px; justify-content: space-between; align-items: flex-start; display: inline-flex">
+      <div data-property-1="kategori - closed" style="width: 196px; padding-left: 50px; padding-right: 50px; padding-top: 14px; padding-bottom: 14px; background: #2E5A44; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 10px; display: inline-flex">
+        <div style="align-self: stretch; color: white; font-size: 24px; font-family: Inter; font-weight: 400; word-wrap: break-word">Makanan</div>
+      </div>
+      <div data-property-1="kategori - closed" style="width: 196px; padding-left: 50px; padding-right: 50px; padding-top: 14px; padding-bottom: 14px; background: #2E5A44; border-radius: 12px; flex-direction: column; justify-content: flex-start; align-items: center; gap: 10px; display: inline-flex">
+        <div style="align-self: stretch; color: white; font-size: 24px; font-family: Inter; font-weight: 400; word-wrap: break-word">Minuman</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1100px; padding-top: 268px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pembayaran berhasil!</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Terima kasih. Restoran akan segera menyiapkan pesanan Anda.</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 36px; display: inline-flex">
+    <div style="width: 574px; height: 518px; position: relative; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+      <div style="width: 510px; left: 32px; top: 32px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 700; line-height: 23.20px; word-wrap: break-word">LUNAS</div>
+      <div style="width: 510px; left: 32px; top: 88px; position: absolute; color: #2F5947; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Makanan enak sedang<br/>menuju harimu.</div>
+      <div style="width: 510px; left: 32px; top: 244px; position: absolute; color: #2F5947; font-size: 18px; font-family: Inter; font-weight: 500; line-height: 26.10px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+      <div style="width: 510px; left: 32px; top: 332px; position: absolute; color: #2F5947; font-size: 19px; font-family: Inter; font-weight: 700; line-height: 27.55px; word-wrap: break-word">Estimasi tiba 15–20 menit</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 510px; height: 52px; padding-left: 16px; padding-right: 16px; left: 32px; top: 430px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat status pesanan</div>
+      </div>
+    </div>
+  </div>
+  <div style="height: 52px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 20px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 250px; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pesanan saya</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 250px; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Butuh bantuan?</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 240px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1120px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pesanan saya</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pesanan sedang diantar</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Driver sudah mengambil pesanan. Bersiap menikmati makanan favorit Anda.</div>
+  <div style="width: 480px; height: 730px; left: 80px; top: 270px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <img style="width: 82px; height: 82px; left: 28px; top: 28px; position: absolute; border-radius: 41px" src="https://placehold.co/82x82" />
+    <div style="width: 320px; left: 132px; top: 28px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Eveline</div>
+    <div style="width: 320px; left: 132px; top: 70px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">VESPA PRIMAVERA · B 6226 KZ</div>
+    <div style="width: 320px; left: 132px; top: 96px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">5,0 · 250 ulasan</div>
+    <div style="width: 424px; height: 114px; left: 28px; top: 158px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 12px">
+      <div style="width: 200px; left: 20px; top: 18px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Estimasi tiba</div>
+      <div style="width: 200px; left: 20px; top: 48px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 800; line-height: 36px; word-wrap: break-word">3 menit</div>
+      <div style="width: 150px; left: 258px; top: 18px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Jarak tersisa</div>
+      <div style="width: 150px; left: 258px; top: 48px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">0,8 km</div>
+    </div>
+    <div style="width: 424px; left: 28px; top: 308px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">Penjemputan</div>
+    <div style="width: 424px; left: 28px; top: 342px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Ayam Geprek Kaliabang · Bekasi</div>
+    <div style="width: 424px; left: 28px; top: 412px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">Tujuan · Rumah</div>
+    <div style="width: 424px; left: 28px; top: 446px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 500; line-height: 26.10px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 424px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 554px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Hubungi driver</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 424px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 634px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Konfirmasi pesanan diterima</div>
+    </div>
+  </div>
+  <div style="width: 768px; height: 584px; left: 592px; top: 270px; position: absolute; overflow: hidden; border-radius: 16px; background-image: url(https://placehold.co/768x584)">
+    <div style="width: 728px; height: 76px; left: 20px; top: 20px; position: absolute; background: white; border-radius: 12px"></div>
+    <div style="width: 688px; left: 40px; top: 32px; position: absolute; color: #2F5947; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Ilustrasi peta dari desain awal</div>
+    <div style="width: 688px; left: 40px; top: 64px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Bukan posisi langsung atau rute geografis pesanan.</div>
+  </div>
+  <div style="width: 768px; height: 122px; left: 592px; top: 878px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+    <div style="width: 720px; left: 24px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Makanan belum sampai?</div>
+    <div style="width: 720px; left: 24px; top: 60px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Hubungi driver atau bantuan. Konfirmasikan hanya setelah pesanan diterima.</div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1100px; padding-top: 268px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pesanan Anda telah selesai</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Terima kasih telah mendukung UMKM lokal melalui UMKM FOOD.</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 36px; display: inline-flex">
+    <div style="width: 574px; height: 518px; position: relative; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+      <div style="width: 510px; left: 32px; top: 32px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 700; line-height: 23.20px; word-wrap: break-word">PESANAN DITERIMA</div>
+      <div style="width: 510px; left: 32px; top: 94px; position: absolute; color: #2F5947; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Selamat menikmati!</div>
+      <div style="width: 510px; left: 32px; top: 180px; position: absolute; color: #2F5947; font-size: 18px; font-family: Inter; font-weight: 400; line-height: 26.10px; word-wrap: break-word">Pesanan berhasil diterima dan selesai pada</div>
+      <div style="width: 510px; left: 32px; top: 250px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">Senin, 2 Nov 2026<br/>07.30 WIB</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 510px; height: 52px; padding-left: 16px; padding-right: 16px; left: 32px; top: 430px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beri ulasan pesanan</div>
+      </div>
+    </div>
+  </div>
+  <div style="height: 52px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 20px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 250px; height: 52px; padding-left: 16px; padding-right: 16px; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pesan lagi</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 304px; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat pesanan saya</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1100px; padding-top: 268px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pesanan sedang disiapkan</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Restoran telah menerima pesanan Anda.</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 36px; display: inline-flex">
+    <div style="width: 574px; height: 650px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+      <div style="width: 510px; left: 32px; top: 28px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Estimasi tiba</div>
+      <div style="width: 510px; left: 32px; top: 64px; position: absolute; color: #2F5947; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">15–20 menit</div>
+      <div style="width: 510px; left: 32px; top: 158px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">01  Pembayaran diterima</div>
+      <div style="width: 510px; left: 32px; top: 196px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Pembayaran Anda sudah dikonfirmasi.</div>
+      <div style="width: 510px; left: 32px; top: 260px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">02  Restoran menyiapkan</div>
+      <div style="width: 510px; left: 32px; top: 298px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Menu pilihan Anda sedang disiapkan.</div>
+      <div style="width: 510px; left: 32px; top: 362px; position: absolute; color: #666D66; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">03  Dalam pengantaran</div>
+      <div style="width: 510px; left: 32px; top: 400px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Driver mengambil lalu mengantar pesanan.</div>
+      <div style="width: 510px; left: 32px; top: 464px; position: absolute; color: #666D66; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">04  Pesanan diterima</div>
+      <div style="width: 510px; left: 32px; top: 502px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Konfirmasi setelah makanan Anda tiba.</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 510px; height: 52px; padding-left: 16px; padding-right: 16px; left: 32px; top: 566px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat pengantaran</div>
+      </div>
+    </div>
+  </div>
+  <div style="height: 52px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 20px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 260px; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Butuh bantuan?</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pesanan saya</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Pantau pesanan aktif dan temukan kembali pesanan favorit Anda.</div>
+  <div style="width: 1280px; height: 260px; left: 80px; top: 268px; position: absolute; background: white; overflow: hidden; border-radius: 20px">
+    <div style="width: 1100px; height: 40px; left: 32px; top: 32px; position: absolute; color: #2E5A44; font-size: 28px; font-family: Inter; font-weight: 700; word-wrap: break-word">Belum ada pesanan</div>
+    <div style="width: 1100px; left: 32px; top: 96px; position: absolute; color: black; font-size: 17px; font-family: Inter; font-weight: 400; word-wrap: break-word">Pesanan akan muncul di sini setelah Anda menyelesaikan simulasi pembayaran.</div>
+    <div style="width: 240px; height: 48px; padding-left: 24px; padding-right: 24px; left: 32px; top: 174px; position: absolute; background: white; border-radius: 12px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Jelajah menu</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Pesanan saya</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Pantau pesanan aktif dan temukan kembali pesanan favorit Anda.</div>
+  <div style="width: 1280px; height: 164px; left: 80px; top: 306px; position: absolute; background: white; overflow: hidden; border-radius: 20px; outline: 1px #2E5A44 solid; outline-offset: -1px">
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 250px; height: 52px; padding-left: 16px; padding-right: 16px; left: 965px; top: 56px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pesan lagi</div>
+    </div>
+    <img style="width: 143px; height: 95px; left: 31px; top: 34px; position: absolute" src="https://placehold.co/143x95" />
+    <div style="width: 245px; height: 32px; left: 187px; top: 66px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Ayam geprek Kaliabang</div>
+    <div style="width: 147px; height: 42px; left: 592px; top: 67px; position: absolute; color: #2E5A44; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Rp 27.500</div>
+    <div style="width: 132px; height: 24px; left: 810px; top: 67px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Beri Ulasan</div>
+  </div>
+  <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 510px; height: 52px; padding-left: 16px; padding-right: 16px; left: 850px; top: 550px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat status pesanan</div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="Default" style="width: 800px; height: 624px; left: 320px; top: 270px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">Pilih penilaian Anda</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #E5EBE0; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pilih nilai 1–5 dahulu</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="1" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: #2E5947; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">1 dari 5 · Sangat kurang</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim ulasan</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="2" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: #2E5947; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">2 dari 5 · Kurang</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim ulasan</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="3" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: #2E5947; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">3 dari 5 · Cukup</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim ulasan</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="4" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: #2E5947; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">4 dari 5 · Baik</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim ulasan</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="5" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: white; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 32px; position: absolute; color: #202521; font-size: 26px; font-family: Inter; font-weight: 700; line-height: 37.70px; word-wrap: break-word">Ulasan pesanan Anda</div>
+    <div style="width: 720px; left: 40px; top: 80px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Bagikan pengalaman menu dan pengantaran Anda.</div>
+    <div style="width: 720px; left: 40px; top: 144px; position: absolute; color: #202521; font-size: 18px; font-family: Inter; font-weight: 700; line-height: 26.10px; word-wrap: break-word">Beri nilai 1–5</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">1</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 184px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">2</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 328px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">3</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 472px; top: 188px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">4</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 128px; height: 52px; padding-left: 16px; padding-right: 16px; left: 616px; top: 188px; position: absolute; background: #2E5947; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">5</div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 264px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 600; line-height: 24.65px; word-wrap: break-word">5 dari 5 · Sangat baik</div>
+    <div style="width: 720px; left: 40px; top: 326px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+      <div style="color: #1C1D1D; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20px; word-wrap: break-word">Ulasan (opsional)</div>
+      <div style="align-self: stretch; height: 52px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 12px; outline: 1.50px #E2E0D0 solid; outline-offset: -1.50px; justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="color: #5C665C; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23px; word-wrap: break-word">Ceritakan pengalaman Anda</div>
+      </div>
+    </div>
+    <div style="width: 720px; left: 40px; top: 450px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih nilai sebelum mengirim ulasan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 514px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim ulasan</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bagaimana pesanan Anda?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ulasan Anda membantu UMKM lokal tumbuh lebih baik.</div>
+  <div data-state="Sent" style="width: 800px; height: 624px; left: 320px; top: 257px; position: absolute; background: #E7F0E8; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 44px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 700; line-height: 43.50px; word-wrap: break-word">Terima kasih atas ulasan Anda!</div>
+    <div style="width: 720px; left: 40px; top: 120px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Penilaian Anda sudah tersimpan dalam alur ini. Sampai bertemu di pesanan berikutnya.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 314px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke menu  </div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1222px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Ada yang bisa dibantu?</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Temukan langkah berikutnya tanpa kehilangan pesanan Anda.</div>
+  <div style="width: 1280px; height: 596px; left: 80px; top: 494px; position: absolute; background: white; overflow: hidden; border-radius: 20px">
+    <div style="width: 1216px; left: 32px; top: 28px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pembayaran belum terkonfirmasi</div>
+    <div style="width: 1216px; left: 32px; top: 68px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Periksa nominal dan metode yang dipilih. Jangan membayar dua kali. Buka kembali halaman pembayaran untuk mengecek status.</div>
+    <div style="width: 1216px; left: 32px; top: 164px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Kode pembayaran kedaluwarsa</div>
+    <div style="width: 1216px; left: 32px; top: 204px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Kembali ke checkout lalu buat kode baru. Kode pembayaran hanya berlaku selama 20 menit.</div>
+    <div style="width: 1216px; left: 32px; top: 300px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pesanan belum sampai</div>
+    <div style="width: 1216px; left: 32px; top: 340px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Periksa status pengantaran dan estimasi tiba. Jangan konfirmasikan pesanan sebelum benar-benar diterima.</div>
+    <div style="width: 1216px; left: 32px; top: 436px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Ingin mengubah atau menghapus pesanan?</div>
+    <div style="width: 1216px; left: 32px; top: 476px; position: absolute; color: #666D66; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Sebelum membayar, kembali ke keranjang untuk mengubah paket atau menghapusnya. Setelah dibayar, periksa status pesanan terlebih dahulu.</div>
+  </div>
+  <div style="width: 624px; height: 198px; left: 80px; top: 258px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 20px">
+    <div style="width: 568px; left: 28px; top: 22px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Customer service</div>
+    <div style="width: 568px; left: 28px; top: 65px; position: absolute; color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Bantuan pembayaran, menu, dan kendala pesanan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 330px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 124px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Chat customer service</div>
+    </div>
+  </div>
+  <div style="width: 624px; height: 198px; left: 736px; top: 258px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 20px">
+    <div style="width: 568px; left: 28px; top: 22px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Driver pengantar</div>
+    <div style="width: 568px; left: 28px; top: 65px; position: absolute; color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Sampaikan petunjuk alamat dan titik penerimaan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 330px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 124px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Chat driver</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Keranjang Anda masih kosong</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Yuk, temukan makanan lokal favorit untuk mengisi hari Anda.</div>
+  <div style="width: 800px; height: 506px; left: 320px; top: 290px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 112px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 700; line-height: 36px; word-wrap: break-word">Belum ada menu yang dipilih</div>
+    <div style="width: 720px; left: 40px; top: 188px; position: absolute; color: #666D66; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Mulai dari paket ayam geprek + nasi + es teh. Harga paket Rp20.000 sebelum ongkir dan biaya layanan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 346px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Jelajahi makanan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 416px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat minuman</div>
+    </div>
+    <div style="width: 40px; height: 40px; left: 40px; top: 28px; position: absolute; overflow: hidden">
+      <div style="width: 30px; height: 18.33px; left: 5px; top: 6.67px; position: absolute; outline: 1.80px #2E5A44 solid; outline-offset: -0.90px"></div>
+      <div style="width: 4px; height: 4px; left: 13px; top: 31.33px; position: absolute; background: #2E5A44"></div>
+      <div style="width: 4px; height: 4px; left: 28px; top: 31.33px; position: absolute; background: #2E5A44"></div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white; overflow: hidden">
+    <div style="width: 240px; left: 80px; top: 28px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 48px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke bantuan</div>
+    </div>
+  </div>
+  <div style="width: 840px; height: 680px; left: 80px; top: 258px; position: absolute; background: white; overflow: hidden; border-radius: 20px">
+    <div style="width: 760px; left: 28px; top: 24px; position: absolute; color: #2E5A44; font-size: 22px; font-family: Inter; font-weight: 600; line-height: 31.90px; word-wrap: break-word">Tim bantuan UMKM FOOD</div>
+    <div style="width: 760px; left: 28px; top: 61px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 17.40px; word-wrap: break-word">SIMULASI PERCAKAPAN</div>
+    <div style="width: 676px; height: 94px; left: 28px; top: 112px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 16px">
+      <div style="width: 636px; left: 20px; top: 18px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Halo! Ada yang bisa saya bantu terkait pembayaran, menu, atau pengantaran Anda?</div>
+    </div>
+    <div style="width: 620px; height: 64px; left: 28px; top: 522px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 16px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+      <div style="width: 584px; left: 18px; top: 18px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Masukkan Pesan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 144px; height: 48px; padding-left: 16px; padding-right: 16px; left: 668px; top: 530px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim</div>
+    </div>
+    <div style="width: 784px; left: 28px; top: 618px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Klik kolom pesan untuk memilih contoh, lalu tekan Kirim.</div>
+  </div>
+  <div style="width: 408px; height: 480px; left: 952px; top: 258px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 20px">
+    <div style="width: 352px; left: 28px; top: 28px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Bantuan yang Anda butuhkan</div>
+    <div style="width: 352px; left: 28px; top: 112px; position: absolute; color: #2E5A44; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Kami siap melayani dengan senang hati</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 222px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat pesanan saya</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 286px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Periksa pembayaran</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 350px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kendala Pembayaran</div>
+    </div>
+  </div>
+  <div style="width: 1000px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 52.20px; word-wrap: break-word">Customer service</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Contoh percakapan untuk mencoba alur bantuan. Tidak terhubung ke petugas sungguhan.</div>
+</div>
+<div style="width: 1440px; height: 1080px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white; overflow: hidden">
+    <div style="width: 240px; left: 80px; top: 28px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 48px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke pelacakan</div>
+    </div>
+  </div>
+  <div style="width: 840px; height: 680px; left: 80px; top: 258px; position: absolute; background: white; overflow: hidden; border-radius: 20px">
+    <div style="width: 760px; left: 28px; top: 24px; position: absolute; color: #2E5A44; font-size: 22px; font-family: Inter; font-weight: 600; line-height: 31.90px; word-wrap: break-word">Eveline · Driver pengantar</div>
+    <div style="width: 760px; left: 28px; top: 61px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 17.40px; word-wrap: break-word">SIMULASI PERCAKAPAN</div>
+    <div style="width: 676px; height: 94px; left: 28px; top: 112px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 16px">
+      <div style="width: 636px; left: 20px; top: 18px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Halo, pesanan Anda sedang dalam perjalanan. Ada petunjuk tambahan untuk menemukan alamat Anda?</div>
+    </div>
+    <div style="width: 620px; height: 64px; left: 28px; top: 522px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 16px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+      <div style="width: 584px; left: 18px; top: 18px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Pilih pesan untuk driver</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 144px; height: 48px; padding-left: 16px; padding-right: 16px; left: 668px; top: 530px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kirim</div>
+    </div>
+  </div>
+  <div style="width: 408px; height: 560px; left: 952px; top: 258px; position: absolute; background: #E7F0E7; overflow: hidden; border-radius: 20px">
+    <div style="width: 352px; left: 28px; top: 28px; position: absolute; color: #2E5A44; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Informasi pengantaran</div>
+    <div style="width: 352px; left: 28px; top: 112px; position: absolute; color: #2E5A44; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Eveline · VESPA PRIMAVERA<br/>B 6226 KZ<br/><br/>Estimasi contoh: 3 menit<br/>Tujuan mengikuti alamat Anda.</div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 310px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Lihat pelacakan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 374px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Customer service</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 352px; height: 48px; padding-left: 16px; padding-right: 16px; left: 28px; top: 438px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pusat bantuan</div>
+    </div>
+  </div>
+  <div style="width: 1000px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 52.20px; word-wrap: break-word">Hubungi driver</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Contoh percakapan dengan pengantar. Tidak terhubung ke driver sungguhan.</div>
+</div>
+<div style="width: 1440px; min-height: 1000px; padding-top: 336px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 28px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 150px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1020px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div data-ikon-keranjang="true" data-kind="Primary" data-state="Default" style="width: 172px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1188px; top: 18px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+      <div style="width: 15px; height: 9.17px; left: 2.50px; top: 3.33px; position: absolute; outline: 1.80px white solid; outline-offset: -0.90px"></div>
+      <div style="width: 2px; height: 2px; left: 6.50px; top: 15.67px; position: absolute; background: white"></div>
+      <div style="width: 2px; height: 2px; left: 14px; top: 15.67px; position: absolute; background: white"></div>
+    </div>
+    <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Keranjang</div>
+  </div>
+  <div style="width: 1280px; height: 60px; left: 80px; top: 238px; position: absolute; background: white; overflow: hidden; border-radius: 12px">
+    <div style="width: 1000px; left: 24px; top: 18px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Ayam geprek</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; word-wrap: break-word">Hasil pencarian</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Klik kolom untuk mengganti contoh pencarian. Tambahkan menu langsung dari hasil di bawah.</div>
+  <div style="width: 1280px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex; flex-wrap: wrap; align-content: flex-start">
+    <div style="width: 302px; height: 450px; position: relative; background: white; overflow: hidden; border-radius: 16px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+      <img style="width: 278px; height: 182px; left: 12px; top: 12px; position: absolute; border-radius: 12px" src="https://placehold.co/278x182" />
+      <div style="width: 262px; left: 20px; top: 214px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Ayam geprek</div>
+      <div style="width: 262px; left: 20px; top: 250px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Ayam Geprek Kaliabang</div>
+      <div style="width: 262px; left: 20px; top: 280px; position: absolute; color: #2E5A44; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Tersedia 55 · rating 5/5</div>
+      <div style="width: 260px; left: 20px; top: 316px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Rp13.000</div>
+      <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 52px; height: 44px; padding-left: 16px; padding-right: 16px; left: 20px; top: 376px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">−</div>
+      </div>
+      <div style="width: 46px; left: 84px; top: 385px; position: absolute; text-align: center; color: #2E5A44; font-size: 18px; font-family: Inter; font-weight: 600; line-height: 26.10px; word-wrap: break-word">0</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 142px; height: 44px; padding-left: 16px; padding-right: 16px; left: 140px; top: 376px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">+ Tambah</div>
+      </div>
+    </div>
+    <div style="width: 302px; height: 450px; position: relative; background: white; overflow: hidden; border-radius: 16px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+      <img style="width: 278px; height: 182px; left: 12px; top: 12px; position: absolute; border-radius: 12px" src="https://placehold.co/278x182" />
+      <div style="width: 262px; left: 20px; top: 214px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Ayam geprek + nasi</div>
+      <div style="width: 262px; left: 20px; top: 250px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Lengkap dengan nasi putih</div>
+      <div style="width: 262px; left: 20px; top: 280px; position: absolute; color: #2E5A44; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Varian menu · Harga per porsi</div>
+      <div style="width: 260px; left: 20px; top: 316px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Rp15.000</div>
+      <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 52px; height: 44px; padding-left: 16px; padding-right: 16px; left: 20px; top: 376px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">−</div>
+      </div>
+      <div style="width: 46px; left: 84px; top: 385px; position: absolute; text-align: center; color: #2E5A44; font-size: 18px; font-family: Inter; font-weight: 600; line-height: 26.10px; word-wrap: break-word">0</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 142px; height: 44px; padding-left: 16px; padding-right: 16px; left: 140px; top: 376px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">+ Tambah</div>
+      </div>
+    </div>
+  </div>
+  <div style="overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 240px; height: 48px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Jelajah makanan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 240px; height: 48px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Jelajah minuman</div>
+    </div>
+  </div>
+</div>

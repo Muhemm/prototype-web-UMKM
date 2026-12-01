@@ -1,0 +1,584 @@
+<div style="width: 1440px; min-height: 1000px; padding-top: 274px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 28px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1150px; left: 80px; top: 138px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Keranjang Anda</div>
+  <div style="width: 1280px; left: 80px; top: 200px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Tambah, kurangi, atau hapus pilihan Anda sebelum pembayaran.</div>
+  <div style="width: 1280px; position: relative; background: white; outline: 1px #2E5A44 solid; outline-offset: -1px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; position: relative; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex">
+      <div style="width: 245px; height: 32px; left: 213px; top: 10px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Ayam geprek Kaliabang</div>
+      <div style="width: 147px; height: 42px; left: 617px; top: 42px; position: absolute; color: #2E5A44; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Rp 20.000</div>
+      <img style="width: 143px; height: 95px; left: 59px; top: 0px; position: absolute" src="https://placehold.co/143x95" />
+      <div style="padding-right: 8px; left: 21px; top: 39px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+        <div style="width: 17.78px; height: 17.78px; position: relative; background: rgba(255, 255, 255, 0); box-shadow: 0px 2px 0px rgba(0, 0, 0, 0.02) inset; border-radius: 2px; outline: 0.89px #2E5A44 solid; outline-offset: -0.89px">
+          <div style="width: 10px; height: 8px; left: 2.91px; top: 7.99px; position: absolute; transform: rotate(-45deg); transform-origin: top left; border-left: 1.78px #2E5A44 solid; border-bottom: 1.78px #2E5A44 solid"></div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 168.78px; height: 32px; left: 824px; top: 32px; position: absolute; flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+      <div style="justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="width: 32px; height: 32px; padding-left: 6px; padding-right: 6px; padding-top: 1px; padding-bottom: 1px; border-top-left-radius: 2px; border-bottom-left-radius: 2px; outline: 0.89px rgba(0, 0, 0, 0.09) solid; outline-offset: -0.89px; justify-content: center; align-items: center; display: flex">
+          <div style="width: 10px; height: 10px; position: relative; overflow: hidden">
+            <div style="width: 10px; height: 1px; left: 0px; top: 4.50px; position: absolute; background: rgba(0, 0, 0, 0.80)"></div>
+          </div>
+        </div>
+        <div style="width: 50px; height: 32px; padding-left: 2px; padding-right: 2px; padding-top: 1px; padding-bottom: 1px; overflow: hidden; border-top: 0.89px rgba(0, 0, 0, 0.09) solid; border-bottom: 0.89px rgba(0, 0, 0, 0.09) solid; flex-direction: column; justify-content: center; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; text-align: center; color: rgba(0, 0, 0, 0.80); font-size: 16px; font-family: Roboto; font-weight: 400; line-height: 16px; word-wrap: break-word">1</div>
+        </div>
+        <div style="width: 32px; height: 32px; padding-left: 6px; padding-right: 6px; padding-top: 1px; padding-bottom: 1px; border-top-right-radius: 2px; border-bottom-right-radius: 2px; outline: 0.89px rgba(0, 0, 0, 0.09) solid; outline-offset: -0.89px; justify-content: center; align-items: center; display: flex">
+          <div style="width: 10px; height: 10px; position: relative; overflow: hidden">
+            <div style="width: 10px; height: 10px; left: 0px; top: 0px; position: absolute; background: rgba(0, 0, 0, 0.80)"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 65px; height: 25px; left: 1186px; top: 38px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Hapus</div>
+  </div>
+  <div style="height: 44px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 230px; height: 44px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Tambah makanan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 230px; height: 44px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Tambah minuman</div>
+    </div>
+  </div>
+  <div style="width: 739px; height: 72px; background: white; border-radius: 22px; border: 1px #2E5A44 solid"></div>
+  <div style="padding-right: 8px; left: 105px; top: 500px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+    <div style="width: 17.78px; height: 17.78px; position: relative; background: rgba(255, 255, 255, 0); box-shadow: 0px 2px 0px rgba(0, 0, 0, 0.02) inset; border-radius: 2px; outline: 0.89px #2E5A44 solid; outline-offset: -0.89px">
+      <div style="width: 10px; height: 8px; left: 2.91px; top: 7.99px; position: absolute; transform: rotate(-45deg); transform-origin: top left; border-left: 1.78px #2E5A44 solid; border-bottom: 1.78px #2E5A44 solid"></div>
+    </div>
+  </div>
+  <div style="left: 131px; top: 499px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih Semua</div>
+  <div style="left: 320px; top: 501px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Total: 1 Produk</div>
+  <div style="width: 147px; height: 42px; left: 517px; top: 495px; position: absolute; color: #2E5A44; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Rp 20.000</div>
+  <div style="width: 160px; height: 48px; padding-left: 16px; padding-right: 16px; left: 640px; top: 483px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Checkout</div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1000px; padding-top: 274px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 28px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 180px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1180px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Beranda</div>
+  </div>
+  <div style="width: 1150px; left: 80px; top: 138px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Keranjang Anda</div>
+  <div style="width: 1280px; left: 80px; top: 200px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Tambah, kurangi, atau hapus pilihan Anda sebelum pembayaran.</div>
+  <div style="width: 1280px; position: relative; background: white; outline: 1px #2E5A44 solid; outline-offset: -1px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; position: relative; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 12px; display: inline-flex">
+      <div style="width: 245px; height: 32px; left: 213px; top: 10px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pisang Goreng</div>
+      <div style="width: 147px; height: 42px; left: 617px; top: 42px; position: absolute; color: #2E5A44; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Rp 7.500</div>
+      <img style="width: 143px; height: 95px; left: 59px; top: 0px; position: absolute" src="https://placehold.co/143x95" />
+      <div style="padding-right: 8px; left: 21px; top: 39px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+        <div style="width: 17.78px; height: 17.78px; position: relative; background: rgba(255, 255, 255, 0); box-shadow: 0px 2px 0px rgba(0, 0, 0, 0.02) inset; border-radius: 2px; outline: 0.89px #2E5A44 solid; outline-offset: -0.89px">
+          <div style="width: 10px; height: 8px; left: 2.91px; top: 7.99px; position: absolute; transform: rotate(-45deg); transform-origin: top left; border-left: 1.78px #2E5A44 solid; border-bottom: 1.78px #2E5A44 solid"></div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 168.78px; height: 32px; left: 824px; top: 32px; position: absolute; flex-direction: column; justify-content: center; align-items: center; display: inline-flex">
+      <div style="justify-content: flex-start; align-items: center; display: inline-flex">
+        <div style="width: 32px; height: 32px; padding-left: 6px; padding-right: 6px; padding-top: 1px; padding-bottom: 1px; border-top-left-radius: 2px; border-bottom-left-radius: 2px; outline: 0.89px rgba(0, 0, 0, 0.09) solid; outline-offset: -0.89px; justify-content: center; align-items: center; display: flex">
+          <div style="width: 10px; height: 10px; position: relative; overflow: hidden">
+            <div style="width: 10px; height: 1px; left: 0px; top: 4.50px; position: absolute; background: rgba(0, 0, 0, 0.80)"></div>
+          </div>
+        </div>
+        <div style="width: 50px; height: 32px; padding-left: 2px; padding-right: 2px; padding-top: 1px; padding-bottom: 1px; overflow: hidden; border-top: 0.89px rgba(0, 0, 0, 0.09) solid; border-bottom: 0.89px rgba(0, 0, 0, 0.09) solid; flex-direction: column; justify-content: center; align-items: flex-start; display: inline-flex">
+          <div style="align-self: stretch; text-align: center; color: rgba(0, 0, 0, 0.80); font-size: 16px; font-family: Roboto; font-weight: 400; line-height: 16px; word-wrap: break-word">1</div>
+        </div>
+        <div style="width: 32px; height: 32px; padding-left: 6px; padding-right: 6px; padding-top: 1px; padding-bottom: 1px; border-top-right-radius: 2px; border-bottom-right-radius: 2px; outline: 0.89px rgba(0, 0, 0, 0.09) solid; outline-offset: -0.89px; justify-content: center; align-items: center; display: flex">
+          <div style="width: 10px; height: 10px; position: relative; overflow: hidden">
+            <div style="width: 10px; height: 10px; left: 0px; top: 0px; position: absolute; background: rgba(0, 0, 0, 0.80)"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="width: 65px; height: 25px; left: 1186px; top: 38px; position: absolute; color: black; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Hapus</div>
+  </div>
+  <div style="height: 44px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex">
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 230px; height: 44px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Tambah makanan</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 230px; height: 44px; padding-left: 16px; padding-right: 16px; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Tambah minuman</div>
+    </div>
+  </div>
+  <div style="width: 739px; height: 72px; background: white; border-radius: 22px; border: 1px #2E5A44 solid"></div>
+  <div style="padding-right: 8px; left: 105px; top: 500px; position: absolute; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+    <div style="width: 17.78px; height: 17.78px; position: relative; background: rgba(255, 255, 255, 0); box-shadow: 0px 2px 0px rgba(0, 0, 0, 0.02) inset; border-radius: 2px; outline: 0.89px #2E5A44 solid; outline-offset: -0.89px">
+      <div style="width: 10px; height: 8px; left: 2.91px; top: 7.99px; position: absolute; transform: rotate(-45deg); transform-origin: top left; border-left: 1.78px #2E5A44 solid; border-bottom: 1.78px #2E5A44 solid"></div>
+    </div>
+  </div>
+  <div style="left: 131px; top: 499px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Pilih Semua</div>
+  <div style="left: 320px; top: 501px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Total: 1 Produk</div>
+  <div style="width: 147px; height: 42px; left: 517px; top: 495px; position: absolute; color: #2E5A44; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Rp 7.500</div>
+  <div data-ikon-keranjang="false" style="width: 160px; height: 48px; padding-left: 16px; padding-right: 16px; left: 640px; top: 483px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Checkout</div>
+  </div>
+</div>
+<div style="width: 25.78px; height: 17.78px; max-width: 400px"></div>
+<div style="width: 25.78px; height: 17.78px; max-width: 400px"></div>
+<div style="width: 1440px; min-height: 1080px; padding-top: 258px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke keranjang</div>
+  </div>
+  <div style="width: 1180px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Periksa & bayar</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Keranjang  /  Checkout  /  Pembayaran</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+      <div style="align-self: stretch; height: 160px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 560px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Diantar ke · Rumah</div>
+        <div style="width: 550px; left: 28px; top: 62px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+        <div style="width: 560px; left: 28px; top: 100px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Estimasi tiba 15–20 menit</div>
+        <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 124px; height: 52px; padding-left: 16px; padding-right: 16px; left: 642px; top: 22px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+          <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah</div>
+        </div>
+      </div>
+      <div style="width: 794px; padding: 28px; background: white; overflow: hidden; border-radius: 20px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: flex">
+        <div style="width: 738px; color: #202521; font-size: 24px; font-family: Inter; font-weight: 600; line-height: 34.80px; word-wrap: break-word">Menu pilihan Anda</div>
+      </div>
+      <div style="align-self: stretch; height: 330px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 730px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilih metode pembayaran</div>
+        <div style="width: 354px; height: 158px; left: 28px; top: 86px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Transfer Bank</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Melalui Virtual Account</div>
+        </div>
+        <div style="width: 354px; height: 158px; left: 418px; top: 79px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 2px #2E5A44 solid; outline-offset: -2px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">QRIS</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Bank atau dompet digital</div>
+          <div style="width: 310px; left: 22px; top: 103px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">● Dipilih</div>
+        </div>
+        <div style="width: 310px; height: 43px; left: 40px; top: 258px; position: absolute; background: #D9D9D9; border-radius: 12px; border: 1px #2E5A44 solid"></div>
+        <div style="width: 105px; height: 22px; left: 53px; top: 269px; position: absolute; color: #2F5947; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pilihan Bank </div>
+        <div style="width: 163px; height: 29px; left: 143px; top: 270px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">BCA Virtual Account</div>
+        <div style="width: 16px; height: 7px; left: 317px; top: 280px; position: absolute; outline: 1px #2E5A44 solid; outline-offset: -0.50px"></div>
+      </div>
+    </div>
+    <div style="width: 454px; height: 570px; position: relative; background: white; overflow: hidden; border-radius: 20px">
+      <div style="width: 390px; left: 28px; top: 24px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Ringkasan biaya</div>
+      <div style="width: 250px; left: 28px; top: 90px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Subtotal menu</div>
+      <div style="width: 130px; left: 302px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">20.000</div>
+      <div style="width: 250px; left: 28px; top: 136px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya pengantaran</div>
+      <div style="width: 130px; left: 302px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">6.000</div>
+      <div style="width: 250px; left: 28px; top: 182px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya layanan</div>
+      <div style="width: 130px; left: 302px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">1.500</div>
+      <div style="width: 398px; height: 1px; left: 28px; top: 230px; position: absolute; background: #E1E4D8"></div>
+      <div style="width: 200px; left: 28px; top: 256px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Total</div>
+      <div style="width: 180px; left: 252px; top: 252px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 800; line-height: 36px; word-wrap: break-word">27.500</div>
+      <div style="width: 390px; left: 28px; top: 320px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Metode dipilih</div>
+      <div style="width: 390px; left: 28px; top: 349px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">QRIS</div>
+      <div style="width: 390px; left: 28px; top: 402px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Dengan melanjutkan, Anda menyetujui rincian pesanan dan biaya di atas.</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 398px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 484px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Bayar sekarang</div>
+      </div>
+      <div style="width: 30px; left: 268px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 23.20px; word-wrap: break-word">Rp</div>
+      <div style="width: 30px; left: 218px; top: 255px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 500; line-height: 29px; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1080px; padding-top: 258px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke keranjang</div>
+  </div>
+  <div style="width: 1180px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Periksa & bayar</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Keranjang  /  Checkout  /  Pembayaran</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+      <div style="align-self: stretch; height: 160px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 560px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Diantar ke · Rumah</div>
+        <div style="width: 550px; left: 28px; top: 62px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+        <div style="width: 560px; left: 28px; top: 100px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Estimasi tiba 15–20 menit</div>
+        <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 124px; height: 52px; padding-left: 16px; padding-right: 16px; left: 642px; top: 22px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+          <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah</div>
+        </div>
+      </div>
+      <div style="width: 794px; padding: 28px; background: white; overflow: hidden; border-radius: 20px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: flex">
+        <div style="width: 738px; color: #202521; font-size: 24px; font-family: Inter; font-weight: 600; line-height: 34.80px; word-wrap: break-word">Menu pilihan Anda</div>
+      </div>
+      <div style="align-self: stretch; height: 330px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 730px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilih metode pembayaran</div>
+        <div style="width: 354px; height: 158px; left: 28px; top: 86px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 1px #E1E4D8 solid; outline-offset: -1px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Transfer Bank</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Melalui Virtual Account</div>
+        </div>
+        <div style="width: 354px; height: 158px; left: 418px; top: 79px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 2px #2E5A44 solid; outline-offset: -2px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">QRIS</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Bank atau dompet digital</div>
+          <div style="width: 310px; left: 22px; top: 103px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">● Dipilih</div>
+        </div>
+        <div style="width: 310px; height: 43px; left: 40px; top: 258px; position: absolute; background: #D9D9D9; border-radius: 12px; border: 1px #2E5A44 solid"></div>
+        <div style="width: 105px; height: 22px; left: 53px; top: 269px; position: absolute; color: #2F5947; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pilihan Bank </div>
+        <div style="width: 163px; height: 29px; left: 143px; top: 270px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">BCA Virtual Account</div>
+        <div style="width: 16px; height: 7px; left: 317px; top: 280px; position: absolute; outline: 1px #2E5A44 solid; outline-offset: -0.50px"></div>
+      </div>
+    </div>
+    <div style="width: 454px; height: 570px; position: relative; background: white; overflow: hidden; border-radius: 20px">
+      <div style="width: 390px; left: 28px; top: 24px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Ringkasan biaya</div>
+      <div style="width: 250px; left: 28px; top: 90px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Subtotal menu</div>
+      <div style="width: 130px; left: 302px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">7.500</div>
+      <div style="width: 250px; left: 28px; top: 136px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya pengantaran</div>
+      <div style="width: 130px; left: 302px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">6.000</div>
+      <div style="width: 250px; left: 28px; top: 182px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya layanan</div>
+      <div style="width: 130px; left: 302px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">1.500</div>
+      <div style="width: 398px; height: 1px; left: 28px; top: 230px; position: absolute; background: #E1E4D8"></div>
+      <div style="width: 200px; left: 28px; top: 256px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Total</div>
+      <div style="width: 180px; left: 252px; top: 252px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 800; line-height: 36px; word-wrap: break-word">15.000</div>
+      <div style="width: 390px; left: 28px; top: 320px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Metode dipilih</div>
+      <div style="width: 390px; left: 28px; top: 349px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">QRIS</div>
+      <div style="width: 390px; left: 28px; top: 402px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Dengan melanjutkan, Anda menyetujui rincian pesanan dan biaya di atas.</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 398px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 484px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Bayar sekarang</div>
+      </div>
+      <div style="width: 30px; left: 268px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 23.20px; word-wrap: break-word">Rp</div>
+      <div style="width: 30px; left: 218px; top: 255px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 500; line-height: 29px; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1080px; padding-top: 258px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke keranjang</div>
+  </div>
+  <div style="width: 1180px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Periksa & bayar</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Keranjang  /  Checkout  /  Pembayaran</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+      <div style="align-self: stretch; height: 160px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 560px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Diantar ke · Rumah</div>
+        <div style="width: 550px; left: 28px; top: 62px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+        <div style="width: 560px; left: 28px; top: 100px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Estimasi tiba 15–20 menit</div>
+        <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 124px; height: 52px; padding-left: 16px; padding-right: 16px; left: 642px; top: 22px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+          <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah</div>
+        </div>
+      </div>
+      <div style="width: 794px; padding: 28px; background: white; overflow: hidden; border-radius: 20px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: flex">
+        <div style="width: 738px; color: #202521; font-size: 24px; font-family: Inter; font-weight: 600; line-height: 34.80px; word-wrap: break-word">Menu pilihan Anda</div>
+      </div>
+      <div style="align-self: stretch; height: 330px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 730px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilih metode pembayaran</div>
+        <div style="width: 354px; height: 158px; left: 28px; top: 76px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 2px #2E5A44 solid; outline-offset: -2px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Transfer Bank</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Melalui Virtual Account</div>
+          <div style="width: 310px; left: 22px; top: 95px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">● Dipilih</div>
+        </div>
+        <div style="width: 354px; height: 158px; left: 416px; top: 86px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 1px #FAFAEC solid; outline-offset: -1px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">QRIS</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Bank atau dompet digital</div>
+        </div>
+        <div style="width: 310px; height: 43px; left: 40px; top: 258px; position: absolute; background: #D9D9D9; border-radius: 12px; border: 1px #2E5A44 solid"></div>
+        <div style="width: 105px; height: 22px; left: 53px; top: 269px; position: absolute; color: #2F5947; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pilihan Bank </div>
+        <div style="width: 163px; height: 29px; left: 143px; top: 270px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">BCA Virtual Account</div>
+        <div style="width: 16px; height: 7px; left: 317px; top: 280px; position: absolute; outline: 1px #2E5A44 solid; outline-offset: -0.50px"></div>
+      </div>
+    </div>
+    <div style="width: 454px; height: 570px; position: relative; background: white; overflow: hidden; border-radius: 20px">
+      <div style="width: 390px; left: 28px; top: 24px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Ringkasan biaya</div>
+      <div style="width: 250px; left: 28px; top: 90px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Subtotal menu</div>
+      <div style="width: 130px; left: 302px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">20.000</div>
+      <div style="width: 250px; left: 28px; top: 136px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya pengantaran</div>
+      <div style="width: 130px; left: 302px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">6.000</div>
+      <div style="width: 250px; left: 28px; top: 182px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya layanan</div>
+      <div style="width: 130px; left: 302px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">1.500</div>
+      <div style="width: 398px; height: 1px; left: 28px; top: 230px; position: absolute; background: #E1E4D8"></div>
+      <div style="width: 200px; left: 28px; top: 256px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Total</div>
+      <div style="width: 180px; left: 252px; top: 252px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 800; line-height: 36px; word-wrap: break-word">27.500</div>
+      <div style="width: 390px; left: 28px; top: 320px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Metode dipilih</div>
+      <div style="width: 390px; left: 28px; top: 349px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">BCA Virtual Account</div>
+      <div style="width: 390px; left: 28px; top: 402px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Dengan melanjutkan, Anda menyetujui rincian pesanan dan biaya di atas.</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 398px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 484px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Bayar sekarang</div>
+      </div>
+      <div style="width: 30px; left: 268px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 23.20px; word-wrap: break-word">Rp</div>
+      <div style="width: 30px; left: 218px; top: 255px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 500; line-height: 29px; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; min-height: 1080px; padding-top: 258px; padding-bottom: 80px; padding-left: 80px; padding-right: 80px; position: relative; background: #FAFAEC; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Kembali ke keranjang</div>
+  </div>
+  <div style="width: 1180px; left: 80px; top: 132px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Periksa & bayar</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Keranjang  /  Checkout  /  Pembayaran</div>
+  <div style="width: 1280px; justify-content: flex-start; align-items: flex-start; gap: 32px; display: inline-flex">
+    <div style="width: 794px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: inline-flex">
+      <div style="align-self: stretch; height: 160px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 560px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Diantar ke · Rumah</div>
+        <div style="width: 550px; left: 28px; top: 62px; position: absolute; color: #202521; font-size: 17px; font-family: Inter; font-weight: 400; line-height: 24.65px; word-wrap: break-word">Jl. Melati Raya No.12 Bekasi Timur</div>
+        <div style="width: 560px; left: 28px; top: 100px; position: absolute; color: #2F5947; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Estimasi tiba 15–20 menit</div>
+        <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 124px; height: 52px; padding-left: 16px; padding-right: 16px; left: 642px; top: 22px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+          <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah</div>
+        </div>
+      </div>
+      <div style="width: 794px; padding: 28px; background: white; overflow: hidden; border-radius: 20px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: flex">
+        <div style="width: 738px; color: #202521; font-size: 24px; font-family: Inter; font-weight: 600; line-height: 34.80px; word-wrap: break-word">Menu pilihan Anda</div>
+      </div>
+      <div style="align-self: stretch; height: 330px; position: relative; background: white; overflow: hidden; border-radius: 16px">
+        <div style="width: 730px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilih metode pembayaran</div>
+        <div style="width: 354px; height: 158px; left: 28px; top: 76px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 2px #2E5A44 solid; outline-offset: -2px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Transfer Bank</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Melalui Virtual Account</div>
+          <div style="width: 310px; left: 22px; top: 95px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">● Dipilih</div>
+        </div>
+        <div style="width: 354px; height: 158px; left: 416px; top: 86px; position: absolute; background: #FAFAEC; overflow: hidden; border-radius: 12px; outline: 1px #FAFAEC solid; outline-offset: -1px">
+          <div style="width: 275px; left: 22px; top: 20px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">QRIS</div>
+          <div style="width: 310px; left: 22px; top: 62px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Bank atau dompet digital</div>
+        </div>
+        <div style="width: 310px; height: 43px; left: 40px; top: 258px; position: absolute; background: #D9D9D9; border-radius: 12px; border: 1px #2E5A44 solid"></div>
+        <div style="width: 105px; height: 22px; left: 53px; top: 269px; position: absolute; color: #2F5947; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Pilihan Bank </div>
+        <div style="width: 163px; height: 29px; left: 143px; top: 270px; position: absolute; color: #666D66; font-size: 12px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">BCA Virtual Account</div>
+        <div style="width: 16px; height: 7px; left: 317px; top: 280px; position: absolute; outline: 1px #2E5A44 solid; outline-offset: -0.50px"></div>
+      </div>
+    </div>
+    <div style="width: 454px; height: 570px; position: relative; background: white; overflow: hidden; border-radius: 20px">
+      <div style="width: 390px; left: 28px; top: 24px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Ringkasan biaya</div>
+      <div style="width: 250px; left: 28px; top: 90px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Subtotal menu</div>
+      <div style="width: 130px; left: 302px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">7.500</div>
+      <div style="width: 250px; left: 28px; top: 136px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya pengantaran</div>
+      <div style="width: 130px; left: 302px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">6.000</div>
+      <div style="width: 250px; left: 28px; top: 182px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Biaya layanan</div>
+      <div style="width: 130px; left: 302px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">1.500</div>
+      <div style="width: 398px; height: 1px; left: 28px; top: 230px; position: absolute; background: #E1E4D8"></div>
+      <div style="width: 200px; left: 28px; top: 256px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">Total</div>
+      <div style="width: 180px; left: 252px; top: 252px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 800; line-height: 36px; word-wrap: break-word">15.000</div>
+      <div style="width: 390px; left: 28px; top: 320px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Metode dipilih</div>
+      <div style="width: 390px; left: 28px; top: 349px; position: absolute; color: #2F5947; font-size: 20px; font-family: Inter; font-weight: 700; line-height: 29px; word-wrap: break-word">BCA Virtual Account</div>
+      <div style="width: 390px; left: 28px; top: 402px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Dengan melanjutkan, Anda menyetujui rincian pesanan dan biaya di atas.</div>
+      <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 398px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 484px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+        <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Bayar sekarang</div>
+      </div>
+      <div style="width: 30px; left: 268px; top: 93px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 500; line-height: 23.20px; word-wrap: break-word">Rp</div>
+      <div style="width: 30px; left: 218px; top: 255px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 500; line-height: 29px; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 136px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+      <div style="width: 26px; height: 24px; left: 268px; top: 182px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word">Rp</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bayar dengan QRIS</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Selesaikan pembayaran agar restoran dapat memproses pesanan Anda.</div>
+  <div style="width: 1280px; height: 108px; left: 80px; top: 258px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+    <div style="width: 500px; left: 28px; top: 22px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Total pembayaran</div>
+    <div style="width: 460px; left: 68px; top: 51px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">27.500                         </div>
+    <div style="width: 300px; left: 950px; top: 22px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20.30px; word-wrap: break-word">Batas waktu pembayaran</div>
+    <div style="width: 300px; left: 950px; top: 50px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">20:00 menit</div>
+    <div style="width: 30px; height: 26px; left: 28px; top: 58px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 600px; height: 558px; left: 80px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 544px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 19px; font-family: Inter; font-weight: 700; line-height: 27.55px; word-wrap: break-word">Scan kode QR melalui aplikasi pilihan Anda</div>
+    <img style="width: 292px; height: 284px; left: 154px; top: 78px; position: absolute" src="https://placehold.co/292x284" />
+    <div style="width: 544px; left: 28px; top: 378px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">CONTOH QR · BUKAN UNTUK TRANSAKSI</div>
+    <div style="width: 544px; left: 28px; top: 412px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">NMID: ID2025444802321</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 544px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 476px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Cek status pembayaran</div>
+    </div>
+  </div>
+  <div style="width: 640px; height: 558px; left: 720px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 576px; left: 32px; top: 28px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Cara membayar</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 90px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 94px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">1</div>
+    <div style="width: 514px; left: 86px; top: 90px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Buka aplikasi bank atau dompet digital yang mendukung QRIS.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 174px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 178px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">2</div>
+    <div style="width: 514px; left: 86px; top: 174px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Scan kode QR dari perangkat lain atau pilih gambar QR dari galeri.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 258px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 262px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">3</div>
+    <div style="width: 514px; left: 86px; top: 258px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Periksa nominal total yang tertera, lalu konfirmasikan pembayaran.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 342px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 346px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">4</div>
+    <div style="width: 514px; left: 86px; top: 342px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Status diperbarui setelah pembayaran berhasil.</div>
+    <div style="width: 576px; left: 32px; top: 462px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">Butuh bantuan?</div>
+    <div style="width: 576px; left: 32px; top: 500px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Pembayaran kedaluwarsa?</div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bayar dengan QRIS</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Selesaikan pembayaran agar restoran dapat memproses pesanan Anda.</div>
+  <div style="width: 1280px; height: 108px; left: 80px; top: 258px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+    <div style="width: 500px; left: 28px; top: 22px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Total pembayaran</div>
+    <div style="width: 460px; left: 68px; top: 51px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">15.000</div>
+    <div style="width: 300px; left: 950px; top: 22px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20.30px; word-wrap: break-word">Batas waktu pembayaran</div>
+    <div style="width: 300px; left: 950px; top: 50px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">20:00 menit</div>
+    <div style="width: 30px; height: 26px; left: 28px; top: 58px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 600px; height: 558px; left: 80px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 544px; left: 28px; top: 22px; position: absolute; color: #202521; font-size: 19px; font-family: Inter; font-weight: 700; line-height: 27.55px; word-wrap: break-word">Scan kode QR melalui aplikasi pilihan Anda</div>
+    <img style="width: 292px; height: 284px; left: 154px; top: 78px; position: absolute" src="https://placehold.co/292x284" />
+    <div style="width: 544px; left: 28px; top: 378px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 600; line-height: 20.30px; word-wrap: break-word">CONTOH QR · BUKAN UNTUK TRANSAKSI</div>
+    <div style="width: 544px; left: 28px; top: 412px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">NMID: ID2025444802321</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 544px; height: 52px; padding-left: 16px; padding-right: 16px; left: 28px; top: 476px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Cek status pembayaran</div>
+    </div>
+  </div>
+  <div style="width: 640px; height: 558px; left: 720px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 576px; left: 32px; top: 28px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Cara membayar</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 90px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 94px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">1</div>
+    <div style="width: 514px; left: 86px; top: 90px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Buka aplikasi bank atau dompet digital yang mendukung QRIS.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 174px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 178px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">2</div>
+    <div style="width: 514px; left: 86px; top: 174px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Scan kode QR dari perangkat lain atau pilih gambar QR dari galeri.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 258px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 262px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">3</div>
+    <div style="width: 514px; left: 86px; top: 258px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Periksa nominal total yang tertera, lalu konfirmasikan pembayaran.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 342px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 346px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">4</div>
+    <div style="width: 514px; left: 86px; top: 342px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Status diperbarui setelah pembayaran berhasil.</div>
+    <div style="width: 576px; left: 32px; top: 462px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">Butuh bantuan?</div>
+    <div style="width: 576px; left: 32px; top: 500px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Pembayaran kedaluwarsa?</div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bayar dengan BCA Virtual Account</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Selesaikan pembayaran agar restoran dapat memproses pesanan Anda.</div>
+  <div style="width: 1280px; height: 108px; left: 80px; top: 258px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+    <div style="width: 500px; left: 28px; top: 22px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Total pembayaran</div>
+    <div style="width: 460px; left: 68px; top: 51px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">27.500</div>
+    <div style="width: 300px; left: 950px; top: 22px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20.30px; word-wrap: break-word">Batas waktu pembayaran</div>
+    <div style="width: 300px; left: 950px; top: 50px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">20:00 menit</div>
+    <div style="width: 30px; height: 26px; left: 28px; top: 58px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 600px; height: 558px; left: 80px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 536px; left: 32px; top: 30px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">BCA Virtual Account</div>
+    <div style="width: 536px; left: 32px; top: 98px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Nomor Virtual Account</div>
+    <div style="width: 536px; left: 32px; top: 134px; position: absolute; color: #202521; font-size: 32px; font-family: Inter; font-weight: 700; line-height: 38.40px; word-wrap: break-word">126 0851 6363 7320</div>
+    <div style="width: 536px; left: 32px; top: 198px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Nomor contoh dari desain awal.</div>
+    <div style="width: 536px; left: 32px; top: 260px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Bayar sesuai nominal</div>
+    <div style="width: 496px; left: 72px; top: 298px; position: absolute; color: #2F5947; font-size: 32px; font-family: Inter; font-weight: 800; line-height: 38.40px; word-wrap: break-word">27.500</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 536px; height: 52px; padding-left: 16px; padding-right: 16px; left: 32px; top: 476px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Cek status pembayaran</div>
+    </div>
+    <div style="width: 30px; height: 26px; left: 32px; top: 305px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 640px; height: 558px; left: 720px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 576px; left: 32px; top: 28px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Cara membayar</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 90px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 94px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">1</div>
+    <div style="width: 514px; left: 86px; top: 90px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Buka BCA mobile, pilih m-Transfer lalu BCA Virtual Account.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 174px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 178px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">2</div>
+    <div style="width: 514px; left: 86px; top: 174px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Masukkan nomor Virtual Account yang tertera di sebelah kiri.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 258px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 262px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">3</div>
+    <div style="width: 514px; left: 86px; top: 258px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Periksa penerima dan total tagihan sebelum melanjutkan.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 342px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 346px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">4</div>
+    <div style="width: 514px; left: 86px; top: 342px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Masukkan PIN Anda. Simpan bukti pembayaran.</div>
+    <div style="width: 576px; left: 32px; top: 462px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">Butuh bantuan?</div>
+    <div style="width: 576px; left: 32px; top: 500px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Pembayaran kedaluwarsa?</div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Bayar dengan BCA Virtual Account</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Selesaikan pembayaran agar restoran dapat memproses pesanan Anda.</div>
+  <div style="width: 1280px; height: 108px; left: 80px; top: 258px; position: absolute; background: #E7F0E8; overflow: hidden; border-radius: 16px">
+    <div style="width: 500px; left: 28px; top: 22px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Total pembayaran</div>
+    <div style="width: 460px; left: 68px; top: 51px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">15.000</div>
+    <div style="width: 300px; left: 950px; top: 22px; position: absolute; color: #2F5947; font-size: 14px; font-family: Inter; font-weight: 500; line-height: 20.30px; word-wrap: break-word">Batas waktu pembayaran</div>
+    <div style="width: 300px; left: 950px; top: 50px; position: absolute; color: #2F5947; font-size: 28px; font-family: Inter; font-weight: 700; line-height: 33.60px; word-wrap: break-word">20:00 menit</div>
+    <div style="width: 30px; height: 26px; left: 28px; top: 58px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 600px; height: 558px; left: 80px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 536px; left: 32px; top: 30px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">BCA Virtual Account</div>
+    <div style="width: 536px; left: 32px; top: 98px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Nomor Virtual Account</div>
+    <div style="width: 536px; left: 32px; top: 134px; position: absolute; color: #202521; font-size: 32px; font-family: Inter; font-weight: 700; line-height: 38.40px; word-wrap: break-word">126 0851 6363 7320</div>
+    <div style="width: 536px; left: 32px; top: 198px; position: absolute; color: #666D66; font-size: 14px; font-family: Inter; font-weight: 400; line-height: 20.30px; word-wrap: break-word">Nomor contoh dari desain awal.</div>
+    <div style="width: 536px; left: 32px; top: 260px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 400; line-height: 21.75px; word-wrap: break-word">Bayar sesuai nominal</div>
+    <div style="width: 496px; left: 72px; top: 298px; position: absolute; color: #2F5947; font-size: 32px; font-family: Inter; font-weight: 800; line-height: 38.40px; word-wrap: break-word">15.000</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 536px; height: 52px; padding-left: 16px; padding-right: 16px; left: 32px; top: 476px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Cek status pembayaran</div>
+    </div>
+    <div style="width: 30px; height: 26px; left: 32px; top: 305px; position: absolute; color: black; font-size: 18px; font-family: Inter; font-weight: 600; word-wrap: break-word">Rp</div>
+  </div>
+  <div style="width: 640px; height: 558px; left: 720px; top: 394px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 576px; left: 32px; top: 28px; position: absolute; color: #202521; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">Cara membayar</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 90px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 94px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">1</div>
+    <div style="width: 514px; left: 86px; top: 90px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Buka BCA mobile, pilih m-Transfer lalu BCA Virtual Account.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 174px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 178px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">2</div>
+    <div style="width: 514px; left: 86px; top: 174px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Masukkan nomor Virtual Account yang tertera di sebelah kiri.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 258px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 262px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">3</div>
+    <div style="width: 514px; left: 86px; top: 258px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Periksa penerima dan total tagihan sebelum melanjutkan.</div>
+    <div style="width: 34px; height: 34px; left: 32px; top: 342px; position: absolute; background: #E7F0E8; border-radius: 8px"></div>
+    <div style="width: 22px; left: 44px; top: 346px; position: absolute; color: #2F5947; font-size: 17px; font-family: Inter; font-weight: 700; line-height: 24.65px; word-wrap: break-word">4</div>
+    <div style="width: 514px; left: 86px; top: 342px; position: absolute; color: #202521; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Masukkan PIN Anda. Simpan bukti pembayaran.</div>
+    <div style="width: 576px; left: 32px; top: 462px; position: absolute; color: #2F5947; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23.20px; word-wrap: break-word">Butuh bantuan?</div>
+    <div style="width: 576px; left: 32px; top: 500px; position: absolute; color: #666D66; font-size: 15px; font-family: Inter; font-weight: 500; line-height: 21.75px; word-wrap: break-word">Pembayaran kedaluwarsa?</div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Waktu pembayaran habis</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Pesanan belum dibayar. Tidak ada saldo yang dipotong oleh alur pratinjau ini.</div>
+  <div style="width: 800px; height: 516px; left: 320px; top: 310px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 42px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 700; line-height: 36px; word-wrap: break-word">Buat pembayaran baru</div>
+    <div style="width: 720px; left: 40px; top: 110px; position: absolute; color: #666D66; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Kode pembayaran berlaku selama 20 menit. Demi keamanan, kode yang kedaluwarsa tidak dapat digunakan kembali.</div>
+    <div style="width: 720px; left: 40px; top: 232px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilihan menu Anda tetap tersimpan.<br/>Buat kode pembayaran baru untuk melanjutkan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 358px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Buat kode pembayaran baru</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 426px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah metode pembayaran</div>
+    </div>
+  </div>
+</div>
+<div style="width: 1440px; height: 1100px; position: relative; background: #FAFAEC; overflow: hidden">
+  <div style="width: 1440px; height: 88px; left: 0px; top: 0px; position: absolute; background: white"></div>
+  <div style="width: 230px; left: 80px; top: 28px; position: absolute; color: #2F5947; font-size: 24px; font-family: Inter; font-weight: 700; line-height: 34.80px; word-wrap: break-word">UMKM FOOD</div>
+  <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 280px; height: 52px; padding-left: 16px; padding-right: 16px; left: 1080px; top: 18px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+    <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah pembayaran</div>
+  </div>
+  <div style="width: 1280px; left: 80px; top: 130px; position: absolute; color: #202521; font-size: 36px; font-family: Inter; font-weight: 700; line-height: 43.20px; word-wrap: break-word">Waktu pembayaran habis</div>
+  <div style="width: 1280px; left: 80px; top: 192px; position: absolute; color: #666D66; font-size: 16px; font-family: Inter; font-weight: 400; line-height: 23.20px; word-wrap: break-word">Pesanan belum dibayar. Tidak ada saldo yang dipotong oleh alur pratinjau ini.</div>
+  <div style="width: 800px; height: 516px; left: 320px; top: 310px; position: absolute; background: white; overflow: hidden; border-radius: 16px">
+    <div style="width: 720px; left: 40px; top: 42px; position: absolute; color: #2F5947; font-size: 30px; font-family: Inter; font-weight: 700; line-height: 36px; word-wrap: break-word">Buat pembayaran baru</div>
+    <div style="width: 720px; left: 40px; top: 110px; position: absolute; color: #666D66; font-size: 20px; font-family: Inter; font-weight: 400; line-height: 29px; word-wrap: break-word">Kode pembayaran berlaku selama 20 menit. Demi keamanan, kode yang kedaluwarsa tidak dapat digunakan kembali.</div>
+    <div style="width: 720px; left: 40px; top: 232px; position: absolute; color: #202521; font-size: 20px; font-family: Inter; font-weight: 600; line-height: 29px; word-wrap: break-word">Pilihan menu Anda tetap tersimpan.<br/>Buat kode pembayaran baru untuk melanjutkan.</div>
+    <div data-ikon-keranjang="false" data-kind="Primary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 358px; position: absolute; background: #C14C00; border-radius: 10px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: white; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Buat kode pembayaran baru</div>
+    </div>
+    <div data-ikon-keranjang="false" data-kind="Secondary" data-state="Default" style="width: 720px; height: 52px; padding-left: 16px; padding-right: 16px; left: 40px; top: 426px; position: absolute; background: white; border-radius: 10px; outline: 1.50px #2E5A44 solid; outline-offset: -1.50px; justify-content: center; align-items: center; gap: 8px; display: inline-flex">
+      <div style="color: #2E5A44; font-size: 16px; font-family: Inter; font-weight: 600; line-height: 23px; word-wrap: break-word">Ubah metode pembayaran</div>
+    </div>
+  </div>
+</div>
+<div style="width: 5.83px; height: 4.16px; outline: 16px white solid; outline-offset: -8px"></div>
+<div style="width: 5.83px; height: 4.16px; outline: 16px white solid; outline-offset: -8px"></div>
